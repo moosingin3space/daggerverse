@@ -1,14 +1,14 @@
 {
   "name": "rust",
-  "engineVersion": "v0.20.6",
+  "engineVersion": "v1.0.0",
   "sdk": {
     "source": "go"
   },
   "dependencies": [
     {
       "name": "wolfi",
-      "source": "github.com/dagger/dagger/modules/wolfi@v0.20.6",
-      "pin": "220be71b0cc1c09f4d70a37df1615800187c9fad"
+      "source": "github.com/dagger/dagger/modules/wolfi@v1.0.0",
+      "pin": "fdc58037bbb4d5e647b2b3ef180355209be00e0e"
     }
   ]
 }
